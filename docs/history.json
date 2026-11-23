@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-11-23",
+    "stories": [
+      {
+        "title": "Mark Briscoe sidelined with knee injury requiring surgery",
+        "tldr": "AEW star Mark Briscoe has been sidelined for nearly five months due to a legitimate knee injury that required surgery. His last appearance in the ring came on the July 1 edition of Dynamite during an AEW World Championship match against MJF. He has been recovering during his time away, though no official timetable for his return has been announced. This marks the second time in recent years that he has faced a lengthy layoff due to knee surgery.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Jeff Hardy reflects on past DUIs and career high-risk moves",
+        "tldr": "During a recent interview, Jeff Hardy expressed deep shame and regret over his past DUIs and the substance abuse struggles that cost him opportunities in major promotions. He offered a public apology, calling his actions childish and reflecting on the dangers of driving under the influence. Hardy also discussed the mindset behind his signature high-risk ladder moves, admitting that fear is part of the fun and sharing the quick prayer he says before taking massive bumps. Furthermore, he touched on his iconic theme music and how it continues to resonate across television.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Anna Jay provides update on recovery from shoulder surgery",
+        "tldr": "AEW star Anna Jay has provided a positive recovery update following shoulder surgery, revealing that she is finally out of her sling after six weeks. During a recent Twitch stream, she explained that while her doctor is pleased with the healing process, physical therapy has been exceptionally tough. Jay has been out of action for over five months, having last wrestled in June, but she recently signed a contract extension with AEW.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Marina Shafir to challenge Persephone for CMLL Women's World Championship",
+        "tldr": "AEW's Marina Shafir is heading to Mexico City to challenge Persephone for the CMLL Women's World Championship at Arena Mexico on Friday, November 27. The match stems from a promo Shafir recorded after losing to Mercedes Mone at AEW Full Gear, where she expressed her relentless drive despite taking losses. Meanwhile, Persephone has held the CMLL title for 261 days and is also pursuing AEW tag team gold alongside Dr. Britt Baker DMD.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Will Ospreay criticizes backstage wrestling documentaries",
+        "tldr": "AEW World Champion Will Ospreay recently shared his thoughts on the modern evolution of wrestling and kayfabe. While he accepts that fans no longer need to believe the action is strictly legitimate, comparing it to enjoying a superhero movie, he draws the line at excessive behind-the-scenes exposure. Ospreay specifically criticized backstage wrestling documentaries for revealing production cues and commercial breaks, bluntly labeling them as a self-serving ego fest for production staff. He believes that maintaining a little bit of mystery and keeping certain elements behind the curtain remains essential for the magic of the industry.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Ricochet reflects on match with Will Ospreay on Dynamite",
+        "tldr": "AEW star Ricochet recently reflected on his emotional match against Will Ospreay during a special Dynamite tribute show dedicated to the late Benjamin Pac Satterley. Ricochet explained that having the match helped him temporarily push the overwhelming sadness aside because the high-stakes physical focus required kept him grounded during a difficult day. Both wrestlers shared deep history with Pac from their days in Dragon Gate and Revolution Pro Wrestling before eventually crossing paths again in AEW. Ospreay ultimately won the sixteen-minute encounter using a Hidden Blade and a top-rope Black Arrow tribute, while other matches on the card featured the Death Riders and Jon Moxley honoring their fallen colleague.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Mara Sade in talks to team with AEW's Kevin Knight",
+        "tldr": "Former WWE and TNA roster member Mara Sade is expected to have joined All Elite Wrestling earlier this year, though she has not yet made her official television debut. During a recent interview, Sade discussed potential plans to team up with her real-life partner, Kevin Knight, who is currently aligned with the Don Callis Family. While she confirmed that internal ideas and thoughts about a partnership have been discussed, nothing has officially materialized on screen just yet.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Andrade El Idolo explains origins of AEW gimmick",
+        "tldr": "Andrade El Idolo recently discussed the accidental origins of his current popular AEW gimmick during an appearance on Talk Is Jericho. What began as a simple throwaway line and a fan meme has evolved into his trademark persona, complete with crowd selfies and viral catchphrases. By listening to the audience and leaning into the chaotic energy of live crowds, Andrade found a way to stand out in a crowded roster.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Wrestling community supports AEW's Rebel in ALS battle",
+        "tldr": "The professional wrestling community is rallying around AEW personality Rebel following her public ALS diagnosis in May 2026. Wrestling legend Gail Kim and TNA Wrestling talent Alisha Edwards are organizing a special charity auction titled Rebel With A Cause to help fund her ongoing medical battle. The event will take place on December 7, 2026, on Whatnot, featuring exclusive memorabilia such as a signed Knockouts Championship belt and Rebel's ring-worn gear. In addition to receiving this community support, Rebel has taken on a prominent role as an ambassador for I AM ALS to help raise disease awareness and advocate for a cure.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Daniel Garcia injured during AEW Collision match against Brody King",
+        "tldr": "Following his scary referee stoppage against Brody King on AEW Collision, Daniel Garcia is reportedly doing better after experiencing immediate numbness and a neck-and-nerve scare. While backstage updates confirm he is okay, his status for the rest of the Continental Classic remains uncertain. Meanwhile, Brody King has expressed frustration over winning via injury, even as he faces severe criticism from rival wrestlers regarding his safety.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Ilja Dragunov defends National Title on AEW Collision",
+        "tldr": "Newly crowned AEW National Champion Ilja Dragunov successfully defended his title against El Clon in a hard-hitting 15-minute match on Collision. The champion showcased innovative offense, including a unique rolling leg toss and a brutal chop exchange, before securing the win with his signature D-Bomb. Following the successful defense, Dragunov has made it clear he is welcoming all future challengers to step up.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Updated match card for ROH Final Battle 2026",
+        "tldr": "Several new title matches have been added to the ROH Final Battle 2026 card on December 4. Deonna Purrazzo will defend her ROH Womens Pure Championship against Emi Sakura, and Athena puts her ROH Womens World Championship on the line against Hyan. Action Andretti defends the ROH World TV Championship in a three-way match, while the ROH World Tag Team Titles will also be decided following a CMLL eliminator.",
+        "promotion": "AEW"
+      }
+    ]
+  },
+  {
     "date": "2026-11-22",
     "stories": [
       {
@@ -240,61 +305,6 @@
       {
         "title": "Young Bucks Drove More Than Six Hours To Make AEW Full Gear After Flight Cancelation",
         "tldr": "While AEW arranged private charters to manage widespread travel chaos, several wrestlers still encountered severe hurdles getting to Full Gear. The Young Bucks were among those grounded, forcing Matt and Nick Jackson to take matters into their own hands rather than risk missing the event. Alongside AEW head of talent relations Christopher Daniels, the champions endured a grueling six-hour car ride from California to Phoenix. The exhausting trip ultimately paid off as they made it to the arena and successfully defended their titles.",
-        "promotion": "AEW"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "stories": [
-      {
-        "title": "Anthony Bowens expected to remain with AEW",
-        "tldr": "Anthony Bowens is expected to remain with All Elite Wrestling after his contract expired in early October alongside former tag team partner Max Caster. While Caster departed the company and wrestled for TNA, backstage sources indicate that Bowens has either re-signed or will finalize a new deal soon. Bowens remained on the official AEW roster page throughout the process, unlike Caster. Fans should not expect a reunion with The Acclaimed, as Bowens recently shut down that possibility on social media.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "The Young Bucks and Nick Jackson on their original vision for AEW as 'PWG on illegal steroids'",
-        "tldr": "During a recent Q&A session ahead of AEW Full Gear, Executive Vice Presidents The Young Bucks reflected on the origins of All Elite Wrestling. Nick Jackson revealed that their original vision for the company was essentially Pro Wrestling Guerrilla on illegal steroids, bringing high-energy, indie-style matches to a major global stage. Matt and Nick also reminisced about their history with the now-hiatus indie promotion and Nick's initial, humorous skepticism toward Tony Khan's pitches when the company was first being conceived.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Video game 'Foxhole' features tribute to late AEW star PAC",
-        "tldr": "The popular multiplayer war video game Foxhole is honoring the late AEW star PAC with a unique tribute in its upcoming Engines of War update. The game is introducing an anti-tank weapon called the P-A-C Bastard Burst Launcher, which nods to the wrestler's famous nickname and initials. PAC tragically passed away on September 27 at the age of 40 due to bronchial asthma, prompting an ongoing wave of tributes from fans, colleagues, and his wife, Natalie.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Matches set for the November 18 episode of AEW Dynamite",
-        "tldr": "Tony Khan has announced a stacked lineup for the November 18 episode of AEW Dynamite from Denver, Colorado, featuring the explosive kick-off of the 2026 Continental Classic tournament. The opening round will see recent allies turn opponents as Hangman Adam Page battles Bandido, alongside Gold League bouts matching Jon Moxley against Orange Cassidy and Speedball Mike Bailey against Nick Wayne. Additionally, Queen Aminata will defend her TBS Championship in a high-stakes four-way match against AZM, Maya World, and Mina Shirakawa.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Sheamus fuels AEW rumors after posting photos with Kazuchika Okada",
-        "tldr": "Former WWE star Sheamus has intensified speculation about a potential move to AEW after sharing photos with AEW star Kazuchika Okada at a red carpet movie premiere. Sheamus has been a free agent since his 19-year WWE contract expired in October, leaving fans guessing about his next career move. Although he has previously sidestepped direct questions about signing with Tony Khan's promotion, this latest social media activity has renewed fan demands for a dream match between the two veterans.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "AEW and Mercedes Moné partner with USA Wrestling women's freestyle team",
-        "tldr": "AEW, Mercedes Mone, and media entrepreneur Keven Undergaro have launched a landmark partnership with USA Wrestling to elevate the U.S. women's freestyle wrestling team ahead of the 2028 Olympic Games in Los Angeles. Mone has been appointed Chief Executive Envoy to mentor and raise awareness for the athletes, utilizing her global platform to spearhead what she calls the Women's Amateur Wrestling Evolution. Meanwhile, AEW steps in as the team's Official Content Partner, offering cross-platform exposure and opportunities for wrestlers to connect with fans and talent at weekly events. The collaboration aims to bridge amateur and professional wrestling, bringing mainstream visibility and brand-building support to world-class female competitors.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Jeff Jarrett missed AEW Full Gear due to travel disruptions",
-        "tldr": "Wrestling veteran Jeff Jarrett recently explained why he was forced to miss the AEW Full Gear pay-per-view event. Severe FAA-related travel disruptions impacted travel across the United States, affecting multiple wrestling promotions including AEW, WWE, and TNA Destination X. Jarrett encountered severe delays during his Minneapolis connection due to a missing first officer, ultimately missing his window to reach the event in Edmonton, Canada. He decided to fly back home to Nashville, though his checked luggage accidentally ended up in Phoenix instead.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Tony Khan addresses whether AEW Blood & Guts could become a PPV",
-        "tldr": "Tony Khan recently addressed whether the AEW Blood and Guts match could ever transition from a television special into its own standalone pay-per-view event. Following the strong ratings success of Blood and Guts 2026 on TBS, Khan made it clear that he prefers keeping the marquee match as a signature TV special to drive viewership. He emphasized that having high-profile, pay-per-view quality episodes of Dynamite and Collision is vital for giving fans exciting events to look forward to on regular television.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Cole Karter's status with AEW following reports of his release",
-        "tldr": "Despite widespread backstage rumors and claims from Cole Karter himself that he was fired, an AEW source clarifies that his departure is not yet finalized. Management has not made a definitive choice regarding his employment following his disputed absence from television tapings. Meanwhile, updates have also emerged regarding Anthony Bowens, who is expected to stay with the promotion as contract talks continue.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Backstage update on MJF fan-kicking incident at AEW Full Gear",
-        "tldr": "MJF accidentally kicked a fan in the face while fleeing the crowd after attacking Will Ospreay at AEW Full Gear, prompting a comedic kayfabe blame campaign from his legal team. Despite the heel antics online, backstage reports indicate the fan was tended to immediately by staff. While she was initially unhappy about the mishap, she was not seriously hurt and the situation is expected to be fully resolved.",
         "promotion": "AEW"
       }
     ]
