@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-29",
+    "stories": [
+      {
+        "title": "Kevin Nash criticizes MJF's ladder match spot at AEW Worlds End",
+        "tldr": "WWE Hall of Famer Kevin Nash recently criticized AEW World Champion MJF on his Kliq This podcast for taking a dangerous brainbuster off a ladder onto another bridged ladder during his match against Kyle Fletcher at AEW Worlds End. Nash argued that a top-tier talent and great promo like MJF shouldn't take such unnecessary risks, noting that the scary bump appeared to genuinely rock the wrestler rather than just being a good sell. The discussion also touched on broader industry safety concerns and the modern pressure to create viral moments, mirroring recent debates about Cody Rhodes taking high-risk cage dives. Despite the physical toll, MJF secured his fourth world title reign and is already scheduled for demanding upcoming defenses against Konosuke Takeshita and Ryohei Oiwa.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Mustafa Ali joining AEW comments by Mike Bailey",
+        "tldr": "Mike Bailey recently shared his thoughts on Mustafa Ali’s surprise debut for All Elite Wrestling on the December 23 episode of AEW Dynamite, where Ali aligned with Top Guy Enterprises and debuted in a trios match. Bailey and Ali share a history dating back to their heated rivalry in TNA, which included a memorable X-Division Championship match at Slammiversary in July 2024. Now that both competitors are in AEW, Bailey believes Ali has finally reached the place where the best wrestle and is eager to reignite their rivalry.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Fallon Henley credits Total Divas with inspiring her wrestling career",
+        "tldr": "WWE NXT star Fallon Henley recently revealed that the reality television series Total Divas was the primary inspiration behind her decision to pursue a professional wrestling career. Although she was not a traditional childhood wrestling fan due to a lack of peers who watched the product, the E! network show hooked her immediately. Watching the talented, athletic, and unapologetically strong women on the screen helped her find her path and figure out who she wanted to be. After paying her dues on the independent circuit and making various appearances, Henley ultimately landed in NXT where she has been a regular since 2021.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "2026 PWI Tag Team 150 List Released, Top 10 Revealed",
+        "tldr": "FTR has secured the number one spot on the newly expanded Pro Wrestling Illustrated Tag Team 150 list for 2026. This marks the third time Dax Harwood and Cash Wheeler have earned the top ranking, following previous victories in 2022 and 2023. Their dominant evaluation period was highlighted by reigns with the AEW World Tag Team Championships and the RevPro Undisputed British Tag Team Championships. Fans can find the complete rankings and details on other featured duos in the February 2027 issue of the magazine.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Rising AEW Star Grabs WWE’s Attention With Recent Vignette — Report",
+        "tldr": "AEW star Nick Wayne has reportedly drawn the attention of WWE officials following a noticeable evolution in his character work and a recent standout vignette. The young wrestler has developed a cocky persona infused with online culture after securing high-profile victories over veteran Chris Jericho. Observers have noted that WWE management is keeping a close eye on his recent television segments and overall progression. Wayne originally signed with the promotion as a teenager and has continued to develop alongside top industry veterans.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Former WWE & AEW Tag Team Set For TNA Return",
+        "tldr": "The Good Brothers, consisting of Doc Gallows and Karl Anderson, are reportedly set to make their return to TNA Wrestling in the new year. The former three-time Impact/TNA World Tag Team Champions have not appeared for the promotion since September 2022. Currently holding multiple championships across the independent circuit, including the MLW World Tag Team titles, their upcoming TNA arrival raises questions about their current title reigns and impending contract expirations.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Matt Hardy: “In an era where the industry has become so fast paced and full of risks, wrestling is still storytelling”",
+        "tldr": "Matt Hardy and Bully Ray recently reflected on their iconic careers and their recent One Final Table match at TNA Bound for Glory 2025. Bully Ray emphasized their enduring physical capability and confidence in delivering an emotional, memorable encounter for the fans. Matt Hardy highlighted that despite the modern wrestling landscape being fast-paced and high-risk, the true core of the industry remains storytelling. They proved this by framing their latest clash around a twenty-five-year legacy of being lifelong rivals.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Kazuchika Okada vs Will Ospreay – AEW Worlds End 2024 | WON Flashback",
+        "tldr": "At AEW Worlds End on December 28, 2024, Kazuchika Okada and Will Ospreay faced off in the Continental Classic final, delivering a critically acclaimed match that earned 5.125 stars from the Wrestling Observer Newsletter. Dave Meltzer highlighted the incredible tournament bouts and Ospreay's stellar year-ending storyline, despite noting criticisms regarding an abundance of heel wins and no title changes on the card. The event also emphasized Okada's legacy as a tournament wrestler, drawing historical parallels to legends like Masahiro Chono, Giant Baba, and Antonio Inoki.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Drew Kasper Missed AEW Dynamite As He And His Wife Welcomed Their First Child",
+        "tldr": "Drew Kasper missed the recent Holiday Bash edition of AEW Dynamite because he and his wife, Erin, welcomed their first child, a healthy baby boy, on Christmas Day. Dave Meltzer of the Wrestling Observer confirmed that this family milestone was the reason for his absence from television. Prior to the birth, Drew and his brother Jacob had recently aligned with FTR and Stokely Hathaway, securing a major victory on AEW Collision and solidifying their place in Top Guy Enterprises alongside new signing Mustafa Ali.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "AEW Revolution 2027 ticket sales and MVP comments",
+        "tldr": "AEW star MVP recently slammed TKO for moving WrestleMania to Saudi Arabia for financial reasons, arguing it alienates traditional fans who rely on domestic WrestleMania week festivities. Meanwhile, AEW Revolution 2027 at SoFi Stadium has surpassed 18,000 distributed tickets with a massive gate already secured. Wrestling observers note the event is tracking to be a major financial success for the company, out-pacing nearly every previous gate in promotion history with months still remaining before showtime.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Dave Meltzer & Bryan Alvarez Talk Swerve Strickland's Status For AEW Revolution",
+        "tldr": "Following his ankle injury at AEW Worlds End, Swerve Strickland's status for the upcoming AEW Revolution pay-per-view remains uncertain. While he initially hoped the issue was minor, his condition worsened by Monday, leading to an impending MRI to determine the exact damage. Industry reports indicate that if it is a severe break requiring surgery, he could be sidelined until April, potentially forcing a change in plans for New Level at the upcoming event.",
+        "promotion": "AEW"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "stories": [
       {
@@ -305,121 +365,6 @@
       {
         "title": "AEW pleased with Revolution ticket sales",
         "tldr": "Despite a recent slowdown in daily movement for AEW Revolution at SoFi Stadium, company officials are thrilled with the initial sales numbers. The promotion moved roughly 16,000 tickets on day one and has already secured a multi-million-dollar gate. Management is now targeting an attendance goal of 35,000 fans over the next four months, positioning the event as a major alternative to WrestleMania season.",
-        "promotion": "AEW"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "stories": [
-      {
-        "title": "Mustafa Ali makes surprise debut on AEW Dynamite and signs with AEW",
-        "tldr": "Mustafa Ali made a surprise debut during the December 23 edition of AEW Dynamite: Holiday Bash in his hometown of Chicago. He was revealed by Stokely Hathaway as the mystery partner for FTR in a trios match, aligning himself with the newly formed faction Top Guy Enterprises. Ali secured the victory for his team by hitting a 450 splash on Mascara Dorada. Shortly after the match, AEW President Tony Khan officially confirmed Ali's signing with the promotion.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "AEW announces schedule additions including Grand Slam London",
-        "tldr": "During the Holiday Bash edition of Dynamite, AEW announced that its upcoming February 10, 2027 event at The O2 in London will officially be branded as Grand Slam London. The show will feature tapings of both Dynamite and Collision, kicking off a 13-date pre-Revolution tour following the Dynasty pay-per-view in Liverpool. Additionally, AEW confirmed major championship matches for the January 1 New Year's Smash edition of Dynamite, including high-stakes title defenses for MJF, Ilja Dragunov, and Darby Allin.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Announce lineup and title matches for AEW Dynamite New Year's Smash",
-        "tldr": "All Elite Wrestling is kicking off 2027 with a special Friday afternoon edition of Dynamite for New Year's Smash on January 1. The card features two major title matches, including Ilja Dragunov defending the AEW National Championship against Brody King with a World title shot on the line. Additionally, Darby Allin will put the AEW TNT Championship on the line against Kyle Fletcher. The event, airing at 3:45 PM ET, also sets the stage for future events including AEW Grand Slam London in February.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Injuries and flu force Tony Khan to alter AEW Dynamite Holiday Bash card",
-        "tldr": "Tony Khan was forced to change the lineup for tonight's AEW Dynamite Holiday Bash in Chicago because a flu outbreak and injuries from the Worlds End pay-per-view have impacted the roster and staff. Khan will announce a revised card after meeting with medical personnel. The event also includes a taping for the final episode of AEW Collision of the year.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Vince Russo and Jonathan Coachman criticize Bryan Danielson teasing return at AEW Revolution",
-        "tldr": "Jonathan Coachman and Vince Russo harshly criticized AEW and Tony Khan following a recent rally and the tease of Bryan Danielson potentially returning to the ring. Coachman slammed the event presentation and claimed Danielson would not sell a single new ticket, while Russo argued that nobody outside the hardcore wrestling bubble cares about the appearance. Danielson previously stepped away from full-time competition due to spinal issues and left fans guessing whether he will wrestle or do commentary at SoFi Stadium on April 10, 2027. While critics argue AEW fails to build new stars and point to potential venue attendance issues, supporters note that appealing to the existing wrestling fanbase can still generate significant revenue.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Match lineup announced for AEW Collision Holiday Bash",
-        "tldr": "The lineup for the upcoming AEW Collision Holiday Bash has been officially announced, featuring a stacked card taped after Wednesday's Dynamite. Highlights include a marquee six-man trios match with the Death Riders taking on The Cut, alongside tag team action featuring The Conglomeration and international talent. Fans can also look forward to women's division bouts, singles matches, and a special appearance by the New Level following recent events.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Mercedes Moné promo on AEW Dynamite",
-        "tldr": "During the Holiday Bash episode of AEW Dynamite, AEW Women’s World Champion Mercedes Mone delivered a celebratory promo following her successful title defense against Starlight Kid at Worlds End. Looking ahead to the April 10 AEW Revolution event at SoFi Stadium, Mone declared her intention to headline the show in the biggest main event possible. She challenged any potential opponent to train hard to earn the spot, famously stating that she is no longer chasing history in 2027, but letting history chase her. This fiery speech has immediately sparked heavy speculation within the wrestling community that she could be teasing a blockbuster match against Bayley, whose WWE contract is reportedly expiring soon and who recently trademarked her pre-WWE name Davina Rose.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Chris Jericho shares story of meeting Clint Eastwood and auditing for American Sniper",
-        "tldr": "Following the passing of legendary Hollywood icon Clint Eastwood at the age of 96, wrestling star Chris Jericho shared a remarkable story about how the director personally requested him to audition for the 2014 film American Sniper in 2013. Jericho flew to Warner Bros Studios in Los Angeles, where he was surprised to find Eastwood sitting in the dark at the back of the room during his reading with the casting director. Although the role ultimately went to Cory Hardrict, Jericho expressed deep honor and gratitude for the unforgettable experience and the thumbs-up he received from the Hollywood legend.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Ilja Dragunov defends AEW National Title against Lee Moriarty on Dynamite",
-        "tldr": "Ilja Dragunov successfully defended his AEW National Championship against ROH Pure Champion Lee Moriarty at the Holiday Bash edition of Dynamite. Following his hard-fought victory, Dragunov cut a promo declaring his sights are now set on the AEW World Championship. This prompted an interruption from Brody King, who objected to Dragunov cutting the line for a world title shot. The confrontation led to an official match being booked for the upcoming New Year's Smash episode, where Dragunov will put his National Title on the line against King, with the winner earning the right to challenge for the World Title.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "MJF calls for an end to ladder matches following AEW Worlds End",
-        "tldr": "Following a brutal AEW Worlds End main event featuring a dangerous brainbuster onto a ladder against Kyle Fletcher, AEW World Champion MJF publicly agreed with calls to end ladder matches. Wrestling observers recently revealed that multiple unnamed wrestlers have privately stated they refuse to ever work another ladder match due to severe injury risks. Veterans and analysts have heavily criticized the escalating danger and unnecessary spots, while MJF reported a laundry list of post-match injuries including damage to his neck, shoulder, mouth, fingernail, and eardrum.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Orange Cassidy talks Conglomeration and identity crisis in AEW",
-        "tldr": "Orange Cassidy recently admitted to experiencing an in-ring identity crisis in AEW after suffering notable losses, such as falling to Hangman Adam Page in the Continental Classic semifinals, because opponents have become too familiar with his unpredictable style. To adapt, Cassidy is working with Conglomeration stablemates Roderick Strong and Kyle O'Reilly to show a different side of his persona. Furthermore, Cassidy teased a major reinvention for The Conglomeration in 2027 as injured members like Mark Briscoe, Willow Nightingale, and Hologram return, with the faction potentially adopting a more aggressive approach moving forward.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "AEW's Wardlow scheduled for GCW Bloodsport Reborn",
-        "tldr": "All Elite Wrestling star Wardlow has been officially announced for Game Changer Wrestling's Bloodsport Reborn event. He is scheduled to compete in a non-tournament SuperFight on February 28th at The Mayan Theatre in Los Angeles. While primarily known as a powerhouse in standard professional wrestling, Wardlow also possesses a background in boxing and jiu-jitsu which he will showcase at the event for the very first time.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "GCW expands The Collective to four days during AEW Revolution weekend",
-        "tldr": "Game Changer Wrestling has expanded its annual multi-promotional event series, The Collective, to a massive four-day schedule for the upcoming AEW Revolution weekend in Los Angeles. Taking place at the Ukrainian Cultural Center, the newly added fourth day on Sunday, April 11, introduces four additional shows dubbed The Collective Hangover. Fans can purchase tickets starting this Friday, though organizers noted that these newly added Sunday events are not included in standard Collective ticket packages.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "DDP comments on AEW Revolution running opposite WWE WrestleMania",
-        "tldr": "Wrestling legend DDP recently shared his thoughts on AEW scheduling its Revolution 2027 event on the exact same night as WWE WrestleMania 43 Night One. Calling the decision a gutsy and crazy move, DDP praised Tony Khan for booking the massive SoFi Stadium in Los Angeles while acknowledging the immense challenge of filling such a large venue. He also drew parallels to the historic Monday Night War between WCW and WWF, emphasizing that having a viable alternative brand is beneficial for both the talent and the fans.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Darby Allin retains TNT Title against Ricochet on AEW Dynamite",
-        "tldr": "Darby Allin successfully defended his TNT Championship against Ricochet during AEW Dynamite Holiday Bash in a hard-fought encounter. The match was set up earlier in the night when Allin announced an open challenge, prompting Ricochet to step up and reference their previous time limit draw from two years ago. With the clock winding down, Allin narrowly escaped defeat by reversing a roll-up into a pinfall with just seven seconds remaining. This victory marks Allin's eighth successful defense during his 116-day reign as champion.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Tony Khan reflects on favorite AEW events from 2026",
-        "tldr": "As 2026 concludes, AEW CEO Tony Khan has reflected on his favorite events of the year. He highlighted AEW All In London and Double or Nothing in New York as his personal top pay-per-views. However, he also singled out a poignant tribute show for the late Benjamin Pac Satterley as the company's most important and best overall production despite the tragic circumstances.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "MJF comments on AEW working relationship with NJPW",
-        "tldr": "In an in-character interview with Tokyo Sports, AEW World Champion MJF claimed that AEW's working relationship with NJPW is currently too generous to New Japan rather than the other way around. Responding to comments from NJPW wrestlers like Yota Tsuji who called for a more equal partnership, MJF dismissed his critics and disparaged New Japan talent. MJF is scheduled to face Ryohei Oiwa at NJPW Wrestle Kingdom 21 on January 4, 2027, at the Tokyo Dome, following an appearance on AEW Dynamite in Chicago.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "MJF visits NJPW headquarters and taunts Hiroshi Tanahashi",
-        "tldr": "Following his surprise attack on Ryohei Oiwa, AEW World Champion MJF paid a visit to NJPW headquarters to taunt company president Hiroshi Tanahashi. MJF reminded Tanahashi of his loss at Forbidden Door 2023 and promised to only slightly embarrass Oiwa using a headlock takeover at Wrestle Kingdom 21. Before returning to the United States for an upcoming title defense against Konosuke Takeshita, MJF also took parting shots at the NJPW office staff.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "AEW Revolution initial ticket sales update and WrestleTix revised count",
-        "tldr": "Following a major correction that revealed higher initial ticket figures for AEW Revolution at SoFi Stadium, sales have hit a significant slowdown. Daily movement dropped sharply after the opening rush settled, leaving nearly eight thousand tickets remaining in the current setup. Meanwhile, company leadership remains confident in filling over thirty thousand seats for the April 2027 event.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Tony Khan discusses Will Ospreay's injury and timeline for AEW return",
-        "tldr": "Following his injury at Full Gear and subsequent vacating of the AEW World Championship, Will Ospreay is currently on the road to recovery. Tony Khan recently provided an update on the star, emphasizing that head injuries require a cautious approach before an in-ring return is cleared. Khan praised Ospreay and expressed sadness over his strong title reign being cut short by unfortunate physical setbacks.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "AEW signs multi-year physical media distribution agreement",
-        "tldr": "AEW has officially finalized a multi-year physical media distribution agreement with MVD Entertainment Group. Terms for the deal were actually agreed upon two months ago after negotiations began in mid-2025. This marks the first time AEW is partnering with an outside distributor, which could potentially bring their pay-per-view releases to major brick-and-mortar retailers.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Tony Khan discusses personal connection to SoFi Stadium for AEW Revolution",
-        "tldr": "Tony Khan has revealed a deep personal history with SoFi Stadium, noting he was actually in the room when the venue was approved a decade ago. The AEW President also shared that Los Angeles feels like home to him because he previously lived in the area. AEW Revolution 2027 is officially set for April 10 at the venue, with tickets currently available for purchase.",
         "promotion": "AEW"
       }
     ]
