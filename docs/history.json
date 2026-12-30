@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-30",
+    "stories": [
+      {
+        "title": "Ric Flair clarifies he no longer works for AEW after WWE Raw appearance",
+        "tldr": "Ric Flair sparked online speculation after making a backstage appearance at a WWE taping in Tampa, Florida, where he posed for photos with his daughter Charlotte Flair and several other WWE talent. In response to the rumors regarding his professional status, the legendary wrestler took to social media to clarify that he no longer works for All Elite Wrestling. Flair originally joined Tony Khan's promotion in late 2023 for Sting's retirement tour, but his multi-year run has now concluded.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Willie Mack frustrated with AEW contract, hopes for WWE opportunity",
+        "tldr": "Veteran professional wrestler Willie Mack recently opened up about his current status with AEW and Ring of Honor, expressing frustration over being downgraded to a per-appearance contract that lacks financial consistency. Despite making his return to the ring for an ROH taping in December after a year-long absence, Mack maintains ambitions of eventually signing with WWE. He previously had a WWE deal in 2014 that fell through due to a knee issue, but he remains optimistic that a fresh opportunity could arise with new management now in place.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Kenny Omega comments on potential AEW vs. WWE crossover match",
+        "tldr": "During a recent interview ahead of his upcoming Wrestle Kingdom appearance, AEW star Kenny Omega discussed his long-standing efforts to pitch a crossover event or collaboration between AEW and WWE. Omega revealed that he has repeatedly sent out feelers to WWE for joint charitable events or matches, only to be met with resistance due to WWE's strict corporate separation. Despite these roadblocks, Omega remains passionate about revolutionizing the industry and stated that he would gladly lose a match if it meant creating a positive, historic moment for professional wrestling fans.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Kenny Omega reflects on NJPW return match against Gabe Kidd",
+        "tldr": "AEW star Kenny Omega recently opened up about his emotional return to the ring against Gabe Kidd at NJPW Wrestle Dynasty 2025 following a lengthy absence due to diverticulitis. Omega admitted he was so nervous and physically uncertain that he genuinely believed the grueling encounter would be his final match. However, the familiar sights and smells of the arena helped calm his fears, allowing him to successfully continue his career and even return to the world title picture.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Darby Allin criticizes wrestlers using AEW as a stepping stone to WWE",
+        "tldr": "AEW star Darby Allin recently criticized wrestlers who attempted to use the promotion as a stepping stone to reach WWE during the company's early days. In a recent interview, Allin praised President Tony Khan's unmatched passion and hands-on approach to running the promotion. He noted that the backstage atmosphere has vastly improved now that individuals with ulterior motives have been washed out. Allin emphasized that the current roster is fully dedicated to growing AEW, which is notably scheduled to host its Revolution event at SoFi Stadium on April 10, 2027.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "MJF discusses stunt injury with David Harbour on Violent Night 2",
+        "tldr": "AEW star MJF recently discussed the physical toll of filming stunt work for the upcoming holiday action sequel Violent Night 2 alongside actor David Harbour. During production, MJF asked Harbour to throw him with maximum force across a room to successfully crash into a distant bench. After nailing the stunt on the first try, the director requested multiple retakes, leading to intense physical repetition. Despite the stunt leaving him with extreme tailbone pain, MJF admitted that he thoroughly enjoyed the punishing experience for the sake of the film.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Queen Aminata details balancing AEW title reign, business, and parenting",
+        "tldr": "AEW TBS Champion Queen Aminata recently discussed how she manages her demanding professional wrestling career alongside her responsibilities as a mother of four adopted children and a successful real estate businesswoman in West Africa. Speaking on Renee Paquette's show Up Close, Aminata explained her daily mindset of taking things one step at a time to handle the intense international travel and high-stakes juggling act. She also shared her deep passion for motherhood and her supportive approach to raising her kids while staying at the top of her game in the professional wrestling industry.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Jonathan Coachman claims AEW PR stated growing audience isn't a priority",
+        "tldr": "Former WWE commentator Jonathan Coachman claimed on a recent podcast episode that an AEW PR representative explicitly told him the company is not trying to grow its ratings or attract new fans. Coachman expressed shock at this statement, arguing that any business should want to expand its customer base. He also criticized Tony Khan's financial backing from his family and lambasted the presentation quality of AEW's recent press conference at SoFi Stadium. Consequently, Coachman labeled AEW a vanity project that survives only due to billionaire funding rather than sound business strategies.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Matt Jackson talks potential major AEW dream match for 2027",
+        "tldr": "Matt Jackson of The Young Bucks recently predicted that a dream match between his team and The New Level will finally take place in 2027, stating that the entire world is ready for the showdown. In an interview with Justin Barrasso of Undisputed, Jackson highlighted the high stakes of the potential matchup while praising The New Level's legendary careers. He also reflected on The Young Bucks recent match against The Motor City Machine Guns at AEW Worlds End, commending the chemistry, timing, and precision shared with Alex Shelley and Chris Sabin.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "Darby Allin speaks on staying grounded in wrestling career",
+        "tldr": "AEW star Darby Allin recently reflected on his journey in professional wrestling and the importance of staying grounded despite his success. During an interview with 11Alive, he recalled his early struggles of living out of his car in a downtown Atlanta parking garage after moving from Washington. Allin explained that this humbling experience made him fall in love with Georgia, which now feels more like home than any other state. He emphasized that it is crucial to appreciate the present moment rather than treating life like a checklist of accomplishments.",
+        "promotion": "AEW"
+      },
+      {
+        "title": "MJF promos ahead of NJPW Wrestle Kingdom 21",
+        "tldr": "AEW World Champion MJF has ignited controversy ahead of his scheduled match at NJPW Wrestle Kingdom 21 by insulting both Korakuen Hall and the Tokyo Dome. During a scathing interview, he took aim at his upcoming opponent Ryohei Oiwa while begrudgingly giving props to Kenny Omega over Yota Tsuji. MJF aims to defend his title in Japan to prove he is the best professional wrestler in the world.",
+        "promotion": "AEW"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "stories": [
       {
@@ -275,96 +335,6 @@
       {
         "title": "Marina Shafir trash-talks Stardom roster ahead of IWGP title match",
         "tldr": "Marina Shafir recently laid down a challenge for the IWGP Women's Championship at Stardom's upcoming New Year Dream event. In her promotional video, she dismissed the entire Stardom roster and took aim at former champion Mercedes Mone. Stardom has now officially locked in the title match against current champion Syuri for January 3, 2027.",
-        "promotion": "AEW"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "stories": [
-      {
-        "title": "Kazuchika Okada's AEW contract expiring soon with WWE interest expected",
-        "tldr": "Kazuchika Okada is reportedly in the final months of the lucrative three-year contract he signed with All Elite Wrestling in early 2024. While it remains unclear if extension talks have officially begun, AEW is heavily invested in retaining the multi-time champion. Should he reach free agency, WWE is widely expected to pursue him with a major offer, while no serious discussions regarding a return to New Japan Pro-Wrestling have emerged.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Athena surpasses Hulk Hogan's world title reign length",
-        "tldr": "Ring of Honor Women's World Champion Athena officially surpassed Hulk Hogan's historic 1,474-day WWF Championship reign by reaching 1,475 days with her title on Christmas Eve. Having previously broken records set by Samoa Joe and Roman Reigns, Athena celebrated the milestone on social media by channeling Hogan's persona and addressing her critics. Her historic run began when she defeated Mercedes Martinez at Final Battle on December 10, 2022.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Gail Kim says TNA fumbled by losing Mustafa Ali to AEW",
-        "tldr": "Following Mustafa Ali's surprise debut on AEW Dynamite as the newest member of Stokely Hathaway's faction, TNA Hall of Famer Gail Kim slammed her former promotion for failing to secure him to a multi-year contract. Kim argued that TNA should have invested heavily in Ali and criticized the current leadership, noting that her ongoing lawsuit with parent company Anthem prevents her from sharing even more unfiltered thoughts. Despite fans arguing that TNA cannot compete with AEW's financial power, Kim maintained that smart investments and a positive workplace environment can retain top-tier talent.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Tyler Breeze makes debut in Ring of Honor",
-        "tldr": "Tyler Breeze has officially made his on-screen debut for Ring of Honor during the December 24 episode, delivering a backstage promo focused on shifting his legacy from a comedic character to a respected in-ring technician. Although his official match debut has not yet aired, he recently competed at tapings in Jacksonville following the expiration of his unique WWE contract in August. The debut has already garnered strong support from backstage figures, including AEW star Austin Creed, who publicly campaigned for a permanent AEW signing due to Breeze's extensive in-ring and digital gaming credentials.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Thekla recalls death threats and hostile fans in Japan",
-        "tldr": "During a recent appearance on Tony Schiavone's What Happened When podcast, AEW star Thekla reflected on her time wrestling in Japan and the extreme reactions she received from fans. Initially surprised by the quiet nature of Japanese crowds, she deliberately adopted an aggressive heel persona to successfully provoke the audience. However, this character work resulted in severe backlash, including online death threats and calls for her deportation. Instead of being discouraged, Thekla viewed this intense hostility as validation that her heel persona was effectively connecting with the fans.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Kofi comments on deathmatch stipulation",
-        "tldr": "Former WWE stars Kofi and Austin Creed, now competing in AEW as part of The New Level alongside Swerve Strickland, recently explained why they agreed to compete in a brutal Texas Death Match at AEW Full Gear. Speaking with TMZ Inside The Ring, Kofi noted that the violent stipulation was necessary to prove their versatility and show they can handle any style of wrestling. Austin Creed further justified the bloody departure from their comedic New Day roots by referencing a quote from Donald Glover about the importance of artistic evolution and creative fulfillment. Ultimately, the trio secured the AEW World Trios Championships in the match, proving they can succeed at the highest degree regardless of the promotion or environment.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Marina Shafir set to challenge for IWGP Women's Championship",
-        "tldr": "AEW star Marina Shafir is officially challenging Syuri for the IWGP Women's Championship at Stardom's New Year Dream event on January 3, 2027. Shafir laid down the challenge via a video promo on December 24, taking aim at the champion and former titleholder Mercedes Mone while representing the Death Riders stable. This high-stakes matchup marks the seventh defense of Syuri's reign and a massive opportunity for Shafir to capture the biggest title of her career. Meanwhile, the stacked January 3 card also features Natsupoi's retirement match alongside Kairi's highly anticipated return to Stardom following her WWE departure.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "MJF details acting goals balancing wrestling and Hollywood",
-        "tldr": "AEW World Champion MJF is successfully balancing his professional wrestling career with growing Hollywood ambitions, recently appearing in films like Violent Night 2 and Happy Gilmore 2. While he eventually expects to land leading roles and dreams of playing a loudmouthed superhero in a Marvel or DC movie, his primary goal is simply entertaining audiences rather than chasing awards like an Oscar. Despite his expanding film resume, MJF's dedication to professional wrestling remains paramount, as evidenced by him recently turning down a major movie opportunity to remain available for the build to AEW Revolution 2027.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "MJF exposes men sliding into his sister's DMs",
-        "tldr": "AEW World Champion MJF is publicly reacting with fury after several men began sending direct messages on Instagram to his sister, Alex Herzog, following her recent television appearances. Herzog recently debuted on AEW Dynamite in a storyline confronting her brother, which quickly garnered significant fan attention and led to unwanted online advances. MJF took to social media to share screenshots of the messages, warning prospective suitors while dealing with his sister's ongoing involvement in professional wrestling.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Andrade El Idolo reported injury concern",
-        "tldr": "Following the Worlds End pay-per-view, Andrade El Idolo appeared poised to cash in his world title contract before being brutally attacked backstage, with evidence pointing directly to AEW World Champion MJF. Andrade subsequently shared a photo from a hospital bed sharing good and bad news for the holidays, while MJF ruthlessly mocked him on social media. Fans remain divided on whether this is a legitimate health issue or a storyline ruse, especially given Andrade's recent match for CMLL.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Best AEW matches of 2026 rated by WON",
-        "tldr": "The Wrestling Observer Newsletter awarded over twenty matches in AEW a rating of five stars or higher throughout 2026, showcasing the promotion's dominance in North American wrestling. The highest-rated bout of the year was the monumental AEW World Championship match at All In: London, where Will Ospreay defeated Kenny Omega to capture the title in a 6.5-star classic. Alongside major pay-per-view spectacles, several matches from weekly television shows like Dynamite and Collision also earned elite ratings.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Dave Meltzer names Jon Moxley and Mistico as wrestler of the decade candidates",
-        "tldr": "During a recent discussion on Wrestling Observer Radio, Dave Meltzer and Bryan Alvarez debated the most valuable wrestler of the decade. Meltzer stated that Jon Moxley and Mistico are the only two choices for the prestigious title, pushing past other top candidates like Roman Reigns and Cody Rhodes. Alvarez expanded on Moxley's impact by highlighting his crucial backstage leadership and status as the heart and soul of the locker room. The conversation was sparked by Moxley's passionate speech following the Worlds End pay-per-view event.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Kyle Fletcher discusses physical wrestling style",
-        "tldr": "AEW star Kyle Fletcher recently discussed his demanding and high-risk wrestling style during an appearance on Ringer Wrestling, explaining that it is inspired by the performers he watched growing up, particularly in New Japan. Despite the severe physical toll and acknowledgment that his neck is his biggest rival, Fletcher remains fully committed to putting his body on the line for his art and the fans. This grueling approach was on display at AEW Worlds End, where he competed in a brutal ladder match for the AEW World Championship. Although he fell short against MJF, who secured his fourth title reign, Fletcher's relentless pursuit of the championship has defined his remarkable growth as a top-tier challenger in 2026.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Backstage details on Mustafa Ali's TNA exit and AEW signing",
-        "tldr": "Following his surprise AEW debut, Mustafa Ali addressed his signing in a new social media promo, emphasizing that he earned his spot after years on the independent circuit. Backstage details have also emerged regarding his quiet departure from TNA Wrestling following their mid-December television tapings. Although his TNA contract expires at the end of December, fans can still expect to see him on the January 7, 2027, episode of iMPACT due to pre-taped programming.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Mercedes Moné issues open challenge to women's division ahead of Revolution",
-        "tldr": "Expanding on her post-Holiday Bash promo, AEW Women's World Champion Mercedes Mone has officially clarified that her open challenge for AEW Revolution is open to any female wrestler regardless of promotion. Taking to social media, the CEO invited all talent to step up their game between now and the April 10 pay-per-view at SoFi Stadium. The cross-promotional nature of the challenge has already sparked heavy fan speculation regarding the status of Bayley, whose WWE contract is reportedly nearing expiration.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "Wardlow set for GCW Bloodsport debut",
-        "tldr": "AEW star Wardlow will make his highly anticipated debut at GCW Bloodsport Reborn on February 28, 2027, at The Mayan Theater in Los Angeles. While his specific opponent remains unannounced, he will participate in a non-tournament SuperFight showcasing his boxing and jiu-jitsu background. The event is part of Bloodsport's major relaunch following Josh Barnett's departure, which also features massive Gauntlet to Glory tournaments and fellow AEW star Shelton Benjamin.",
-        "promotion": "AEW"
-      },
-      {
-        "title": "AEW pleased with Revolution ticket sales",
-        "tldr": "Despite a recent slowdown in daily movement for AEW Revolution at SoFi Stadium, company officials are thrilled with the initial sales numbers. The promotion moved roughly 16,000 tickets on day one and has already secured a multi-million-dollar gate. Management is now targeting an attendance goal of 35,000 fans over the next four months, positioning the event as a major alternative to WrestleMania season.",
         "promotion": "AEW"
       }
     ]
